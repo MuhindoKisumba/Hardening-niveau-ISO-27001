@@ -157,17 +157,6 @@ Tester les sauvegardes
 
 Réaliser des audits périodiques
 
- Structure du projet
- -------------------
- cisco-iso27001-hardening/
-│
-├── hardening-basic.cfg
-├── hardening-iso27001.cfg
-├── acl-security.cfg
-├── logging-ntp.cfg
-├── backup-config.cfg
-└── README.md
-
  Auteur
  ------
 MUHINDO KISUMBA Abdiel
